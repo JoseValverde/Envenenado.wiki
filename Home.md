@@ -4,11 +4,9 @@ Nuestro próxima aplicación será "Envenenados", un generador para el juego con
 
 El generador contarás con varios apartados: 
 
-0- Portada. 
-
-1. PJ - Acceso a generador de PJ. 
-
-2. La Daga y su tripulación. - Acceso a generador de tripulación. 
+—0- Portada. 
+—1. PJ - Acceso a generador de PJ. 
+— 2. La Daga y su tripulación. - Acceso a generador de tripulación. 
 3. Enemigos. 3.1. Piratas y demás. Acceso a generador 
 3.2. Tripulaciones, grupos y turbas. Acceso a generador 
 3.3. Balandros y barcos. Acceso a generador 
